@@ -610,7 +610,3 @@ bcftools view \
 | pandas    | 2.0.3 |
 
 ---
-
-# Suggested Repository Structure
-
-
